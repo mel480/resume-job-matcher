@@ -39,3 +39,17 @@ This project uses Natural Language Processing (NLP) techniques to compare resume
 - Use advanced models (BERT, embeddings)
 - Improve semantic understanding
 - Add web interface for user interaction
+
+## Example Output
+
+Given a resume and multiple job descriptions, the system produces similarity scores:
+
+- Software Engineer Intern → 78% match
+- Data Analyst → 65% match
+- Frontend Developer → 52% match
+
+This helps users quickly identify the most relevant roles.
+
+## Key Insight
+
+Resumes with overlapping technical keywords (e.g., Python, SQL, Machine Learning) achieve higher similarity scores, highlighting the importance of keyword alignment for ATS systems.
